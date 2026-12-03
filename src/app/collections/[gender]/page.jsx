@@ -175,21 +175,21 @@ function CollectionContent() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         
         {/* Controls Bar */}
-        <div className="flex items-center justify-between pb-6 border-b border-neutral-200">
-          <div className="flex items-center gap-4">
+        <div className="flex items-center justify-between gap-1.5 sm:gap-4 pb-6 border-b border-neutral-200">
+          <div className="flex items-center gap-2 sm:gap-4 min-w-0">
             <button
               onClick={() => setMobileFilterOpen(true)}
-              className="lg:hidden flex items-center gap-2 px-3 py-2 border border-black text-xs font-bold uppercase tracking-wider text-black"
+              className="lg:hidden flex items-center gap-1 sm:gap-2 px-2 sm:px-3 py-1.5 sm:py-2 border border-black text-[10px] sm:text-xs font-bold uppercase tracking-tight sm:tracking-wider text-black whitespace-nowrap flex-shrink-0"
             >
-              <Filter className="w-3.5 h-3.5" /> Filters {activeFiltersCount > 0 && `(${activeFiltersCount})`}
+              <Filter className="w-3 h-3 sm:w-3.5 sm:h-3.5 flex-shrink-0" /> Filters {activeFiltersCount > 0 && `(${activeFiltersCount})`}
             </button>
-            <span className="text-xs font-semibold text-neutral-500 uppercase tracking-wider">
+            <span className="text-[10px] sm:text-xs font-semibold text-neutral-500 uppercase tracking-tight sm:tracking-wider whitespace-nowrap truncate">
               Showing <strong>{filteredProducts.length}</strong> Products
             </span>
           </div>
 
           {/* Sort By Dropdown */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 flex-shrink-0">
             <label htmlFor="sort-select" className="text-xs text-neutral-500 font-medium uppercase tracking-wider hidden sm:inline">
               Sort By:
             </label>
@@ -197,7 +197,7 @@ function CollectionContent() {
               id="sort-select"
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              className="text-xs font-bold uppercase tracking-wider bg-white border border-neutral-300 py-2 px-3 focus:outline-none focus:border-black cursor-pointer"
+              className="text-[10px] sm:text-xs font-bold uppercase tracking-tight sm:tracking-wider bg-white border border-neutral-300 py-1.5 sm:py-2 px-1.5 sm:px-3 focus:outline-none focus:border-black cursor-pointer max-w-[125px] sm:max-w-none"
             >
               <option value="featured">Featured Drops</option>
               <option value="bestseller">Best Sellers</option>
